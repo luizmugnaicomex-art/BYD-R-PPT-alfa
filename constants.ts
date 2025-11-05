@@ -124,7 +124,7 @@ export const translations: Translations = {
         ] as ChartData[],
         
         'sec6_title': '6. DESAFIO: 80 EMBARQUES COM DOCUMENTAÇÃO PENDENTE',
-        'sec6_focus': '<strong>Foco:</strong> Apresentar a situação dos 80 embarques que aguardam documentação para nacionalização, totalizando 11.280 veículos e um valor de R$ 131,8 milhões.',
+        'sec6_focus': '<strong>Foco:</strong> Apresentar a situação dos 80 embarques que aguardam documentação para nacionalização, totalizando 11.280 veículos e um valor de USD 131,8 milhões.',
         'sec6_metric1_val': '80',
         'sec6_metric1_title': 'Embarques Aguardando',
         'sec6_metric1_desc': 'Total de embarques aguardando a documentação necessária para o processo de DI ÚNICA.',
